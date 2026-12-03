@@ -1,9 +1,6 @@
 SPLASH-UI - ANIMATED SSH LOGIN SCREEN
 ====================================
 
-Repository:
-https://github.com/FriendlyGriffin/bash-Scripts
-
 OVERVIEW
 --------
 SPLASH-UI is a Bash-based terminal animation that displays an embedded,
@@ -229,3 +226,6 @@ IMPORTANT NOTES
 - This README documents the UI script at /Services/SPLASH-UI.sh. If the
   filename or location changes, update the launcher and permission commands
   to match the new path.
+
+HAVE FUN -- 
+Griffin was here
